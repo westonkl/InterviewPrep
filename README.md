@@ -308,8 +308,8 @@ An **Interpreted language** executes its statements line by line. Languages such
 > I have sorted these based on their frequency/utility in technical interviews.
 
 - **Big O Notation:** :point_left: super important  
-:timer_clock: Big O notation is the language we use to describe the effieciency of algorithms (time and space complexity). It usually is used to describe the expected scenario. 
-For example, quick sort will run in O(n) time on a sorted array, O(n^2) worst case, and O(nlogn) on average. Big O roughly describes calcuations in an iteration, dropping constants and non-dominants.
+:timer_clock: Big O notation is the language we use to describe the efficiency of algorithms (time and space complexity) as an asymptotic upper bound—typically describing the worst-case scenario unless stated otherwise (e.g., average or amortized). 
+For example, QuickSort runs in O(n log n) on average, but hits its O(n^2) worst case on an already-sorted array when using a naive first/last pivot (whereas Insertion Sort runs in O(n) on an already-sorted array). Big O roughly describes how operations scale with input size, dropping constants and non-dominant terms.
 	* [Coding-interview university](https://github.com/jwasham/coding-interview-university#algorithmic-complexity--big-o--asymptotic-analysis)
 	* [Big O cheat sheet](https://www.bigocheatsheet.com/)
 	* [Python Time Complexity](https://wiki.python.org/moin/TimeComplexity)
@@ -391,9 +391,9 @@ Understanding [list comprehensions](https://www.w3schools.com/python/python_list
 
 **Lambda** is an anonymous function in Python that can accept any number of arguments, but can only have a single expression. It is generally used in situations requiring an anonymous function for a short time period.
 
-**\_\_init\_\_** is a constructor method in Python and is automatically called to allocate memory when a new object/instance is created. All classes have an \_\_init\_\_ method associated with them. It helps in distinguishing methods and attributes of a class from local variables. This is also an example of a dunder method (double underscore) which is used to override something.  
+**\_\_init\_\_** is the initializer method in Python, automatically called after `__new__` creates and allocates memory for a new instance. It initializes the object's attributes and is an example of a dunder (double underscore) method used to customize built-in behavior.  
 
-**Self** is a keyword in Python used to define an instance or an object of a class. In Python, it is explicitly used as the first parameter, unlike in Java where it is optional. It helps in distinguishing between the methods and attributes of a class from its local variables
+**`self`** is a naming convention (not a reserved keyword) in Python for the first parameter of an instance method, representing the instance of the class. Unlike Java's implicit `this`, it is explicitly passed as the first parameter and distinguishes instance attributes and methods from local variables.
 
 **Decorators** in Python are essentially functions that add functionality to an existing function in Python without changing the structure of the function itself. They are represented by the @decorator_name in Python and are called in bottom-up fashion.  
 Here are some: https://docs.python.org/3/library/functools.html
@@ -401,7 +401,7 @@ Here are some: https://docs.python.org/3/library/functools.html
 **\*args** can be used to pass multiple positional arguments (tuple)  
 **\*\*kwargs** can be used to pass multiple keyword/named arguments (dict)  
 
-**Functions** are first-class objects. This means that they can be assigned to variables, returned from other functions and passed into functions. Classes are also first class objects. Note arguments are passed by reference. **Read these** [builtin functions](https://docs.python.org/3.11/library/functions.html)  
+**Functions** are first-class objects. This means that they can be assigned to variables, returned from other functions and passed into functions. Classes are also first class objects. Note that arguments are passed by object reference (pass-by-assignment). **Read these** [builtin functions](https://docs.python.org/3.11/library/functions.html)  
 
 Understand [**namespaces**](https://realpython.com/python-namespaces-scope/) and **scope**.  
 
@@ -413,10 +413,11 @@ Understand [**namespaces**](https://realpython.com/python-namespaces-scope/) and
 Memory in Python is handled by the Python Memory Manager. All Python objects are stored in a private heapspace dedicated to Python, which is mostly inaccessible to the programmer. Python has built-in garbage collection to recycle unused memory.  
 
 ```python
-class hi:
-   def helloWorld():
-	print('Hello World!')
-   helloWorld()
+class Greeter:
+    def hello_world(self):
+        print("Hello World!")
+
+Greeter().hello_world()
 ```
 
 [Python Interview Questions](https://www.interviewbit.com/python-interview-questions/)  
@@ -457,7 +458,7 @@ console.log('1' ===  1);
 ```
 
 JavaScript embedded in HTML:
-```javascript
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -595,11 +596,15 @@ The improvements offered by Bash include:
 **Name:** 
 A word consisting solely of letters, numbers, and underscores, and beginning with a letter or underscore. Names are used as shell variables and function names. Also referred to as an identifier.
 
+Create `hello.sh`:
 ```bash
-nano hello.sh
 #!/bin/bash
 echo "Hello World"
-./hello-world.sh
+```
+Make it executable and run it:
+```bash
+chmod +x hello.sh
+./hello.sh
 ```
 
 [Bash Reference Manual](https://www.gnu.org/savannah-checkouts/gnu/bash/manual/bash.html)  
@@ -642,14 +647,14 @@ echo "Hello World"
 - [Learn git in 15 min (video)](https://www.youtube.com/watch?v=USjZcfj8yxE&list=PLIin1ELTMmjYRmbQo_fYwU2vWtaK5CXxp&index=1)
 
 My general initial local project workflow:
-```
-- git init repo in directory
-- git switch -c <branch-name>
-- git add files
-- git status
-- git commit -m "asdf"
-- git fetch origin master
-- git push -u origin master
+```bash
+git init
+git switch -c <branch-name>
+git add <files>
+git status
+git commit -m "Describe your change concisely"
+git fetch origin main
+git push -u origin <branch-name>
 ```
 
 ## Docker
@@ -756,12 +761,11 @@ ORDER BY Customers.CustomerName;
 
 What are the SQL aggregate functions?
 - COUNT
-- MAX/MIN
+- SUM
 - AVG
-- GROUP BY
-- CASE
-- DISTINCT
-- JOINS
+- MIN / MAX
+
+Other common SQL clauses & operations (not aggregate functions): `GROUP BY`, `HAVING`, `DISTINCT`, `CASE`, `JOIN`
 
 What are the different types of joins and can you explain them?  
 
@@ -863,7 +867,7 @@ Database management systems were developed to handle the following difficulties 
    - **UPDATE** 
       - updates existing data within a table
    - **DELETE** 
-      - Delete all records from a database table
+      - Delete specific records matching a `WHERE` condition (or all rows if `WHERE` is omitted)
    - **MERGE** 
       - UPSERT operation (insert or update)
 
@@ -1020,9 +1024,9 @@ There are several steps involved in normalizing a database. The steps are referr
 - **Secondary Index:** 
    - Secondary index provides secondary means of accessing a file for which primary access already exists.  
   
-**B-Tree**  
-A self balancing tree used as a database  
-- At every level , we have Key and Data Pointer and data pointer points to either block or record. 
+**B-Tree / B+ Tree**  
+A self-balancing search tree commonly used for database indexes (most relational databases like PostgreSQL and MySQL/InnoDB use **B+ Trees**, where record pointers live in linked leaf nodes for fast range scans).  
+- In a B-Tree, every level stores keys and data pointers pointing to a block or record.
 
 **Properties of B-Trees:** 
 - Root of B-tree can have children between **2** and **P**, where P is Order of tree. 
@@ -1217,12 +1221,13 @@ There 5 different types of EC2 instances: general purpose, compute-optimized, me
 **FaaS:** Function as a Service -manage functions  
 **DaaS:** Data as a Service  
 
-What are the **5 pillars** of the AWS framework?  
+What are the **6 pillars** of the AWS Well-Architected Framework?  
 - Operational Excellence
 - Security
 - Reliability
 - Performance Efficiency
 - Cost Optimization
+- Sustainability
   
 Can you explain the concept of serverless?
 
@@ -1347,7 +1352,7 @@ Using **Semaphore**:
 ### ACID :alembic:
 - Atomicity - each transaction is a single unit (fails or succeeds completely)
 - Consistency - a transaction can only bring the database from one valid state to another
-- Isolation - all transactions in a concurrent stream get executed fully
+- Isolation - concurrent transactions execute independently without interfering with each other (preventing anomalies like dirty, non-repeatable, or phantom reads, depending on the isolation level)
 - Durability - once a transaction has been committed it will remain so
 
 ### CAP Theorem for distributed computing
@@ -1442,7 +1447,7 @@ Quantile: value under which a certain percent lies
 Dispersion -> Variance: average of the squared deviation from the mean 
 (subtract the mean and square the result, then find the average of those differences)
 
-[Standard deviation](https://www.mathsisfun.com/data/standard-deviation.html) = variance
+[Standard deviation](https://www.mathsisfun.com/data/standard-deviation.html) = √variance (the square root of variance)
 
 [How to Learn Statistics for Data Science As A Self Starter (video)](https://www.youtube.com/watch?v=zRUliXuwJCQ&list=WL&index=1)  
 
@@ -1460,17 +1465,8 @@ Dispersion -> Variance: average of the squared deviation from the mean
 **Normal distribution:** 
 	A continuous probability distribution that is symmetric about the mean (Bell curve).
 
-**Variance** = how scattered the predictions are from the actual value
-High variance means overfitting
-
-**Correlation** measures how strongly two variables are related.
-- In covariance two items vary together and it’s a measure that indicates the extent to which two random variables change in tandem
-  
-**Error** = bias + variance
-
-**Bias** = how far the predicted values are from the actual values
-
-High bias means you are underfitting
+**Correlation** measures the strength and direction of the linear relationship between two variables (normalized between -1 and 1).
+- **Covariance** measures the extent to which two random variables vary together in tandem (unnormalized).
 
 ----------------------------------------
 ## Data
@@ -1580,7 +1576,7 @@ Possible Interview Topics:
 - Precision is the positive predictive value - rate of correct predictions
 
 **F1 Score:**  
-	A weighted average of the precision and recall of a model (1 best, 0 worst)
+	The harmonic mean of precision and recall: `2 * (Precision * Recall) / (Precision + Recall)` (1 best, 0 worst; penalizes large imbalances between precision and recall)
 
 ### Supervised Algorithms:
 - Linear Regression
@@ -1615,17 +1611,10 @@ What is the difference between **discriminative** and **generative** models?
 - **Generative**
 	- Learn distributions (ex: naive bayes)
 
-Time series: K-fold cv  
-
-**Variance** = how scattered the predictions are from the actual value  
-High variance means overfitting  
-
-**Correlation** measures how strongly two variables are related.  
-In covariance two items vary together and it’s a measure that indicates the extent to which two random variables change in cycle  
-
-**Error** = bias + variance  
-**Bias** = how far the predicted values are from the actual values  
-High bias means you are underfitting
+**Bias–Variance Tradeoff:**  
+`Total Error = Bias² + Variance + Irreducible Error`  
+- **Bias** = error from overly simplistic model assumptions (how far average predictions are from actual values). High bias means underfitting.  
+- **Variance** = sensitivity of model predictions to fluctuations in the training set (how much predictions vary across different training samples). High variance means overfitting.
 
 How to deal with **underfitting**:
 - Add features
@@ -1638,21 +1627,21 @@ How to deal with **overfitting**:
 - Batch  normalization
 
 Regularization is a technique where we penalize the loss function for flexibility  
-            **L1 and L2 regularization:**  
-L2 regularization tends to spread error among all the terms, while L1 is more binary/sparse, with many variables either being assigned a 1 or 0 in weighting. L1 corresponds to setting a Laplacean prior on the terms, while L2 corresponds to a Gaussian prior.
+**L1 and L2 regularization:**  
+L2 regularization (Ridge) penalizes the sum of squared weights, shrinking them smoothly across all features. L1 regularization (Lasso) penalizes the sum of absolute weights and promotes sparsity by driving unimportant feature weights all the way to **0** (effectively performing feature selection). L1 corresponds to a Laplacian prior on the weights, while L2 corresponds to a Gaussian prior.
 
 Type 1 error is a false positive  
 Type 2 error is a false negative  
 
 **What is deep learning,** and how does it contrast with other machine learning algorithms?  
-  	Deep learning is a subset of machine learning that is concerned with neural networks: how to use backpropagation and certain principles from neuroscience to more accurately model large sets of unlabelled or semi-structured data. In that sense, deep learning represents an unsupervised learning algorithm that learns representations of data through the use of neural nets.
+  	Deep learning is a subset of machine learning that uses multi-layer neural networks trained via backpropagation to automatically learn hierarchical feature representations from raw data (images, text, audio, etc.). Deep learning applies across supervised, unsupervised, self-supervised, and reinforcement learning—unlike traditional ML algorithms that typically rely on manual feature engineering.
 
 **Convolutional Neural Network:**
   	a Deep Learning algorithm which can take in an input image, assign importance (learnable weights and biases) to various aspects/objects in the image and be able to differentiate one from the other.  
 [A comprehensive guide to CNNs](https://towardsdatascience.com/a-comprehensive-guide-to-convolutional-neural-networks-the-eli5-way-3bd2b1164a53)
 
 What cross-validation technique would you use on a time series dataset?  
-  K-folds with forward chaining. As it is inherently ordered by date and is biased towards the later dates  
+  Time-based / forward-chaining cross-validation (expanding or rolling windows), rather than standard K-fold CV, because time series data is ordered chronologically and random splits would leak future data into past folds.  
 
 What is the difference between **bagging** and **boosting**?  
 https://quantdare.com/what-is-the-difference-between-bagging-and-boosting/
@@ -1702,4 +1691,4 @@ BERT: https://www.kaggle.com/mdfahimreshm/bert-in-depth-understanding
 ## TODO
 - add spark and kafka and hadoop section
 - add Go and Rust
-- add messaging services section ie redis, redux, rabbitmq
+- add messaging services section ie Redis, Kafka, RabbitMQ, SQS
