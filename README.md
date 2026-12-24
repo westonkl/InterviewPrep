@@ -35,10 +35,13 @@
 - [AWS :cloud:](aws/README.md)
 - [Software Testing :hammer_and_wrench:](#software-testing)
 - [Parallel Processing :thread:](#parallel-processing)
-- [System Design :building_construction:](#system-design-preparation)
-	- [ACID :alembic:](#acid-alembic)
-	- [CAP Theorem](#cap-theorem-for-distributed-computing)
-	- [SOLID design](#solid)
+- [System Design :building_construction:](system-design/README.md)
+	- [Interview Framework](system-design/README.md#interview-framework-5-step-playbook)
+	- [Core Building Blocks](system-design/README.md#core-distributed-building-blocks)
+	- [ACID :alembic:](system-design/README.md#acid-alembic)
+	- [CAP Theorem & PACELC](system-design/README.md#cap-theorem--pacelc)
+	- [Canonical Walkthroughs](system-design/README.md#canonical-walkthroughs)
+	- [LLD & SOLID](system-design/README.md#low-level-design-lld--oop-principles)
 - [Data, Statistics & Probability :bar_chart:](data-and-stats/README.md)
 	- [Statistics and Probability :four_leaf_clover:](data-and-stats/README.md#statistics-and-probability)
 	- [Distributions](data-and-stats/README.md#distributions)
@@ -723,67 +726,8 @@ Using **Semaphore**:
 
 -----------------------------------------------------
 
-## System Design preparation:
-
-> :building_construction: This section is more of a high level view of some important things to know about database design and software design. You may get a more in depth system design focused interview where you are asked to design a product or fix/improve one.  
-[Here is a useful repo for a system design interview](https://github.com/donnemartin/system-design-primer)
-
-![system design overview](https://i.imgur.com/jj3A5N8.png)
-
-### ACID :alembic:
-- Atomicity - each transaction is a single unit (fails or succeeds completely)
-- Consistency - a transaction can only bring the database from one valid state to another
-- Isolation - concurrent transactions execute independently without interfering with each other (preventing anomalies like dirty, non-repeatable, or phantom reads, depending on the isolation level)
-- Durability - once a transaction has been committed it will remain so
-
-### CAP Theorem for distributed computing
-this states that it is not possible for a distributed computer system to simultaneously provide all three of the following guarantees:
-- **Consistency** (all nodes see the same data even at the same time with concurrent updates )
-- **Availability** (a guarantee that every request receives a response about whether it was successful or failed)
-- **Partition tolerance** (the system continues to operate despite arbitrary message loss or failure of part of the system)
-
-### Code Reusability
-Candidate design features for software reuse include:
-- [Adaptable](https://en.wikipedia.org/wiki/Adaptability)
-- Brief: small size
-- [Consistency](https://en.wikipedia.org/wiki/Consistency)
-- [Correctness](https://en.wikipedia.org/wiki/Correctness_(computer_science))
-- [Extensibility](https://en.wikipedia.org/wiki/Extensibility)
-- Fast
-- Flexible
-- Generic
-- Localization of volatile (changeable) design assumptions (David Parnas)
-- [Modularity](https://en.wikipedia.org/wiki/Modularity_(programming))
-- [Orthogonality](https://en.wikipedia.org/wiki/Orthogonality)
-- Parameterization
-- Simple: low complexity
-- Stability under changing requirements
-
-## SOLID
-> Five design principles intended to make software designs more understandable, flexible, and maintainable
-
-### Single Responsibility Principle (SRP)
-This principle states that there should never be more than one reason for a class to change. This means that you should design your classes in such a way that each class should have a single purpose.
-- Ex: An Account class is responsible for managing Current and Saving Account but a CurAccount and a SavingAccount classes are specialized. Hence both are responsible for a single purpose only.
-
-### Open/Closed Principle (OCP)
-This principle states that software entities **(classes, modules, functions, etc.) should be open for extension but closed for modification.** The "closed" part of the rule states that once a module has been developed and tested, the code should only be changed to correct bugs. The "open" part says that you should be able to extend existing code in order to introduce new functionality.
-- Ex: A PaymentGateway base class contains all basic payment related properties and methods. This class can be extended by different PaymentGateway classes for different payment gateway vendors to achieve their functionalities. Hence it is open for extension but closed for modification.
-
-### Liskov Substitution Principle (LSP)
-This principle states that functions that use pointers or references to base classes must be able to use objects of derived classes without knowing it.
-- Ex: Assume that you have an inheritance hierarchy with Person and Student. Wherever you can use Person, you should also be able to use a Student, because Student is a subclass of Person.
-
-### Interface Segregation Principle (ISP)
-This principle states that Clients should not be forced to depend upon interfaces that they don’t use. This means the number of members in the interface that is visible to the dependent class should be minimized.
-
-### Dependency Inversion Principle (DIP)
-- High level modules should not depend upon low level modules. Both should depend upon abstractions.
-- Abstractions should not depend upon details. Details should depend upon abstractions.
-- It helps us to develop loosely coupled code by ensuring that high-level modules depend on abstractions rather than concrete implementations of lower-level modules. The Dependency Injection pattern is an implementation of this principle
-
-### DRY (Don’t Repeat Yourself)
-This principle states that each small piece of knowledge (code) may only occur exactly once in the entire system. This helps us to write scalable, maintainable and reusable code.
+## System Design :building_construction:
+Moved to its own guide: **[System Design README](system-design/README.md)** (5-step interview framework, networking, caching, database scaling, ACID/CAP/PACELC, messaging/queues, reliability, observability, canonical walkthroughs, and LLD/SOLID/design patterns).
 
 -------------------------------------------
 [Link to top](#table-of-contents) :point_left:
@@ -803,4 +747,3 @@ Moved to its own guide: **[ML Prep & NLP README](ml-prep/README.md)** (evaluatio
 
 ## TODO
 - add spark and kafka and hadoop section
-- add messaging services section ie Redis, Kafka, RabbitMQ, SQS
