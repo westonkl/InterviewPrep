@@ -18,7 +18,7 @@
 	- [C](#c)
 	- [C++](#c-1)
 	- [Scala](#scala)
-- [Tools :toolbox:]()
+- [Tools :toolbox:](#tools)
 	- [Git :octocat:](#git)
 	- [Docker :whale:](#docker)
 	- [Node.js](#node-js)
@@ -44,7 +44,6 @@
 		- [A/B Testing](#ab-testing)
 	- [Data Cleaning :toilet:](#data-cleaning)
 	- [Spark :sparkles:](#spark): WIP
-	- [Hadoop](#hadoop): WIP
 - [ML Prep :brain:](#ml-prep)
 	- [Evaluation Metrics :dart:](#evaluation-metrics)
 - [NLP :writing_hand:](#nlp)
@@ -61,25 +60,16 @@
 
 ## Resume Help
 :page_with_curl: Look up [Mayuko](https://www.youtube.com/watch?v=J5gy9iqjwXM) and [Ken Jee](https://www.youtube.com/watch?v=DM1eE_Coh6g&list=PL2zq7klxX5ARnFpk83JauioZb5zyxNZek) for the best resume advice.  
-General guidelines include: keeping it to one page, demonstrating impact at past positions, fitting your skills to a job, and [demonstrating knowledge](gaining-experience) of tools and languages. 
+General guidelines include: keeping it to one page, demonstrating impact at past positions, fitting your skills to a job, and [demonstrating knowledge](#gaining-experience) of tools and languages. 
 
 ## Applying 
 - [Best times to apply](https://betterprogramming.pub/the-software-engineering-application-timeline-f0b064927a1f)
 - [How recruiting works in tech (video)](https://www.youtube.com/watch?v=1DvPu3BEzZc)
 - [How to find Software Engineering job openings (video)](https://www.youtube.com/watch?v=KObiuTFYTkM)
-  
-Good application sites include:
-- [Linkedin](https://www.linkedin.com/feed/) has expensive job postings so mostly big companies are posting and they are quite competitive.
-- Consider using [Indeed](https://www.indeed.com/)
-- [Tripe Byte](https://triplebyte.com/?ref=ga_20180823_search_brand_t1&gclid=EAIaIQobChMI77a43rS28wIVh4zICh2DVA58EAAYASAAEgJGA_D_BwE): A resource to 'pre'-interview
-- [Wellfound](https://angel.co/): the best startup search tool
-- [Canvas](https://www.canvas.com/app/discover/jobs), [Smartr](https://www.smartr.me/), [The Muse](https://www.themuse.com/)
-
-Try to add keywords to your linkedin profile, and make sure it is kept up to date. Recruiters will come to you and it is a great way to get a foot in the door. Pay attention to job descriptions and try to learn the skills and technologies to make yourself relevant to the field you would like to get into. Additionally reaching out through a well thought out message to a recruiter or manager may help you get an interview.  
 
 **Motivation** 
-* [How to study everyday (video)](https://www.youtube.com/watch?v=kICh_d6tHQk&list=WL&index=1)
-* [How to focus on learning (video)](https://www.youtube.com/watch?v=wlCz8nkDNqo&list=WL&index=7)
+* [How to study everyday (video)](https://www.youtube.com/watch?v=kICh_d6tHQk)
+* [How to focus on learning (video)](https://www.youtube.com/watch?v=wlCz8nkDNqo)
 * :books: Atomic Habbits by James Clear
 
 ## How to Land a SWE Internship :climbing:
@@ -96,7 +86,7 @@ Try to add keywords to your linkedin profile, and make sure it is kept up to dat
 > :star: Creating and working on meaningful personal projects is incredibly important towards demonstrating your experience.
 
 Expanding your resume/portfolio:  
-- :brain: [Kaggle](kaggle.com)
+- :brain: [Kaggle](https://www.kaggle.com/)
 - Creating a RESTful API
 - Web applications (with persistent memory)
 - :bar_chart: SQL analysis (tableau, powerbi)
@@ -110,7 +100,7 @@ Expanding your resume/portfolio:
 ## Misc helpful links:
 - [Leetcode](https://leetcode.com/problemset/all/) - best technical problem source :point_left: **use this!!**
 - [Codewars](https://www.codewars.com/kata/search/my-languages?q=&&beta=false&order_by=popularity%20desc): easier problems
-- [Mode (SQL)](https://mode.com/sql-tutorial/)
+- [Mode (SQL)](https://www.thoughtspot.com/sql-tutorial)
 - [StrataScratch](https://www.stratascratch.com/)
 
 #### Other Helpful Repos: :octocat:
@@ -126,18 +116,17 @@ Expanding your resume/portfolio:
 - [ML Interview](https://github.com/theainerd/MLInterview) :brain:
 - [DevOPs Guide](https://github.com/Tikam02/DevOps-Guide) :whale:
 - [Sites Every Programmer Should Visit](https://github.com/sdmg15/Best-websites-a-programmer-should-visit#general-coding-advice)
-- [Build Your Own X](https://github.com/danistefanovic/build-your-own-x)
+- [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x)
 - [Learning Roadmaps](https://github.com/liuchong/awesome-roadmaps) :world_map:
 - [Project Based Learning](https://github.com/practical-tutorials/project-based-learning)
 - [Free Programming Books](https://github.com/EbookFoundation/free-programming-books) :books:
   
 **Truly Random Articles**  
-[How a browser works](https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/)  
+[How a browser works](https://web.dev/articles/howbrowserswork)  
 [Raft Article](https://raft.github.io/)  
-[Code Review Best Practices](https://www.kevinlondon.com/2015/05/05/code-review-best-practices.html)  
-[Expectations of a Junior Developer](http://blog.thefirehoseproject.com/posts/expectations-of-a-junior-developer/)  
+[Code Review Best Practices](https://kevinlondon.com/2015/05/05/code-review-best-practices/)  
 [A Billion Cheat Sheets on Everything](https://devhints.io/)  
-[Google Learning](https://developers.google.com/learn)  
+[Google Learning](https://developers.google.com/solutions/catalog)  
 
 **Dev Tool Websites**  
 [Color Gradient Generator Website :art:](https://coolors.co/)  
@@ -150,7 +139,7 @@ Expanding your resume/portfolio:
 #### Mock interviews:
 Places to find another person to practice interview with: :microphone:  
 - https://interviewing.io/
-- https://www.pramp.com/#/
+- [Pramp (now Exponent Practice)](https://www.tryexponent.com/practice)
 - https://www.swecareers.com/mock-interviews
   
 **Example Coding Interviews:** :film_projector:  
@@ -251,7 +240,7 @@ Here is my problem solving process:
 6. Try to find edge cases
 ```
 
-[5 Problem Solving Tips for Cracking Coding Interview Questions](https://www.youtube.com/watch?v=GBuHSRDGZBY&list=WL&index=1)
+[5 Problem Solving Tips for Cracking Coding Interview Questions](https://www.youtube.com/watch?v=GBuHSRDGZBY)
 
 #### Fundamentals and General Technical 'Trivia'
 > I have found technical trivia sometimes thrown into behavioral interviews; these are some of them.
@@ -340,7 +329,7 @@ Divide and Conquer works by dividing the problem into sub-problems, conquer each
 - [Dynamic Programming](https://leetcode.com/tag/dynamic-programming): 
 Dynamic programming is mostly the process of finding overlapping subproblems and caching results for later(memoization). (ie solving recursive problems iteratively and/or with caching)
 	* [Errichto Dynamic Programming Lecture 1](https://www.youtube.com/watch?v=YBSt1jYwVfU&list=PLIin1ELTMmjYRmbQo_fYwU2vWtaK5CXxp&index=1)     
-	* [5 Simple Steps for Solving Dynamic Programming Problems](https://www.youtube.com/watch?v=aPQY__2H3tE&list=WL&index=1)
+	* [5 Simple Steps for Solving Dynamic Programming Problems](https://www.youtube.com/watch?v=aPQY__2H3tE)
 	* [Unique paths](https://www.youtube.com/watch?v=fEcyKrdIkho): my favorite DP problem
 - [Greedy Algorithms](https://leetcode.com/tag/greedy): 
 Chooses the closest optimum is chose at each step to achieve the best solution.
@@ -360,7 +349,7 @@ You aren't likely to be asked to implement these, but knowledge of their runtime
 ----  
 - [SQL](https://leetcode.com/tag/database/):  
 Interviewing for data science and data analytics roles, I have found sql questions thrown in. They will tell you if its in the interview.
-	- [Mode (SQL)](https://mode.com/sql-tutorial/), [strataScratch](https://www.stratascratch.com/)
+	- [Mode (SQL)](https://www.thoughtspot.com/sql-tutorial), [strataScratch](https://www.stratascratch.com/)
 
 ---------------------------------
 
@@ -373,7 +362,7 @@ Interviewing for data science and data analytics roles, I have found sql questio
 
 :spiral_notepad: [Python](https://www.w3schools.com/python/) is my go to technical interview language as it is beatiful, pythonic, and relatively easy. I highly recommend you learn it and use it in your interviews. 
 
-**Python** has the following [**data types**](https://docs.python.org/3.11/library/stdtypes.html) built-in by default, in these categories:  
+**Python** has the following [**data types**](https://docs.python.org/3/library/stdtypes.html) built-in by default, in these categories:  
 Text Type:	```str```  
 Numeric Types:	```int, float, complex```  
 Sequence Types:	```list, tuple, range```  
@@ -401,7 +390,7 @@ Here are some: https://docs.python.org/3/library/functools.html
 **\*args** can be used to pass multiple positional arguments (tuple)  
 **\*\*kwargs** can be used to pass multiple keyword/named arguments (dict)  
 
-**Functions** are first-class objects. This means that they can be assigned to variables, returned from other functions and passed into functions. Classes are also first class objects. Note that arguments are passed by object reference (pass-by-assignment). **Read these** [builtin functions](https://docs.python.org/3.11/library/functions.html)  
+**Functions** are first-class objects. This means that they can be assigned to variables, returned from other functions and passed into functions. Classes are also first class objects. Note that arguments are passed by object reference (pass-by-assignment). **Read these** [builtin functions](https://docs.python.org/3/library/functions.html)  
 
 Understand [**namespaces**](https://realpython.com/python-namespaces-scope/) and **scope**.  
 
@@ -428,7 +417,7 @@ Greeter().hello_world()
 
 ## JavaScript:
 
-<img align="right" width="50" height="50" src="https://c.tenor.com/TReUojNlZ6wAAAAi/js-javascript.giff">
+<img align="right" width="50" height="50" src="https://c.tenor.com/TReUojNlZ6wAAAAi/js-javascript.gif">
 
 > [JavaScript](https://www.javascript.com/) is a high level dynamically typed interpreted oop language that is single threaded. Multiparadigm language supports: event-driven, functional, and imperative programming styles.  
 > *JavaScript sets the behavior of web pages.*
@@ -483,7 +472,7 @@ JavaScript embedded in HTML:
 
 ## Java 
 
-<img align="right" width="50" height="50" src="https://i.stack.imgur.com/8NkOQ.gif">
+<img align="right" width="50" height="50" src="https://i.sstatic.net/8NkOQ.gif">
 
 > :coffee: [**Java**](https://en.wikipedia.org/wiki/Java_(programming_language)) is a high-level, class-based, object-oriented programming language that is designed to have as few implementation dependencies as possible. It is a general-purpose programming language intended to let application developers write once, run anywhere (WORA)
 
@@ -546,7 +535,7 @@ note [Cython exists](https://cython.org/) and is v cool
 
 -----------
 ## C++
-<img align="right" width="80" src="https://res.cloudinary.com/practicaldev/image/fetch/s--xVCufn18--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_66%2Cw_880/https://dev-to-uploads.s3.amazonaws.com/uploads/articles/5nnkrcc3kixypm642opg.gif">
+<img align="right" width="70" src="https://upload.wikimedia.org/wikipedia/commons/1/18/ISO_C%2B%2B_Logo.svg">
 
 > [C\+\+](https://en.wikipedia.org/wiki/C%2B%2B) is a general-purpose language with OOP, generic and functional features. I has access to low-level memory manipulation and is an extension of C ("C with classes").  
 > C++ has two main components: a direct mapping of hardware features provided primarily by the C subset, and zero-overhead abstractions based on those mappings.   
@@ -564,7 +553,7 @@ int main()
 ```
 ----------
 ## Scala
-<img align="right" width="70" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Scala-full-color.svg/220px-Scala-full-color.svg.png">
+<img align="right" width="70" src="https://upload.wikimedia.org/wikipedia/commons/3/39/Scala-full-color.svg">
 
 > [Scala](https://en.wikipedia.org/wiki/Scala_(programming_language)) is a strong statically typed general-purpose programming language which supports both object-oriented programming and functional programming. Designed to be concise, many of Scala's design decisions are aimed to address criticisms of Java
 
@@ -608,7 +597,7 @@ chmod +x hello.sh
 ```
 
 [Bash Reference Manual](https://www.gnu.org/savannah-checkouts/gnu/bash/manual/bash.html)  
-[Bash for beginners](https://tldp.org/LDP/Bash-Beginners-Guide/html/)
+[BashGuide (Wooledge)](https://mywiki.wooledge.org/BashGuide)
 
 -----------------
 
@@ -635,7 +624,7 @@ chmod +x hello.sh
 
 **Markdown help:** :octocat: 
 > [Markdown Cheatsheet (general)](https://wordpress.com/support/markdown-quick-reference/)  
-> [Mastering markdown](https://guides.github.com/features/mastering-markdown/)  
+> [Mastering markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)  
 > [List of great github profile readmes](https://github.com/codeSTACKr/awesome-github-profile-readme)  
 > [List of github  actions repos](https://github.com/sdras/awesome-actions)  
 > [Emoji Cheatsheet](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md#objects) :heart_eyes:  
@@ -658,9 +647,7 @@ git push -u origin <branch-name>
 ```
 
 ## Docker
-> :whale: [Docker](https://docs.docker.com/get-started/overview/#the-docker-daemon) is an open platform for developing, shipping, and running applications. Docker provides the ability to package and run an application in a loosely isolated environment called a container.  
-
-![Docker](https://docs.docker.com/engine/images/architecture.svg)
+> :whale: [Docker](https://docs.docker.com/get-started/docker-overview/) is an open platform for developing, shipping, and running applications. Docker provides the ability to package and run an application in a loosely isolated environment called a container.  
 
 **Docker architecture**  
 *Docker uses a client-server architecture.* The Docker client talks to the Docker daemon, which does the heavy lifting of building, running, and distributing your Docker containers. The Docker client and daemon can run on the same system, or you can connect a Docker client to a remote Docker daemon. The Docker client and daemon communicate using a REST API, over UNIX sockets or a network interface. Another Docker client is Docker Compose, which lets you work with applications consisting of a set of containers.
@@ -728,7 +715,7 @@ Node.js runs single-threaded, non-blocking, asynchronous programming, which is v
 [Node interview questions](https://www.interviewbit.com/node-js-interview-questions/)
 
 ## React
-[:atom: React.js](https://reactjs.org/) is JavaScript Library for building user interfaces
+[:atom: React.js](https://react.dev/) is JavaScript Library for building user interfaces
 
 [React interview questions](https://www.interviewbit.com/react-interview-questions/)
 
@@ -774,8 +761,6 @@ What is a view?
 What are entities and relationships?
 
 [SQl Interview Questions](https://www.interviewbit.com/sql-interview-questions/)  
-  
-https://github.com/AkashSingh3031/The-Complete-FAANG-Preparation/blob/master/2%5D.%20Technical%20Subjects/Interview%20Questions/2).%20Database%20Management%20System%20(DBMS)/_01)Top_50_DBMS_Question_and_answers.md  
 
 ------
 
@@ -797,21 +782,21 @@ NoSQL is a collection of data items represented in a key-value store, document s
 
 A key-value store generally allows for O(1) reads and writes and is often backed by memory or SSD. Data stores can maintain keys in lexicographic order, allowing efficient retrieval of key ranges. Key-value stores can allow for storing of metadata with a value.
 - [Key-value database](https://en.wikipedia.org/wiki/Key-value_database)
-- [Redis architecture](http://qnimate.com/overview-of-redis-architecture/)
+- [Redis documentation](https://redis.io/docs/latest/)
 
 **Document Store**
 > Abstraction: key-value store with documents stored as values
 
 A document store is centered around documents (XML, JSON, binary, etc), where a document stores all information for a given object. Document stores provide APIs or a query language to query based on the internal structure of the document itself. *Note, many key-value stores include features for working with a value's metadata, blurring the lines between these two storage types.*
-- [MongoDB architecture](https://www.mongodb.com/mongodb-architecture)
+- [MongoDB architecture](https://www.mongodb.com/resources/products/fundamentals/mongodb-architecture)
 
 **Wide Column Store**
 > Abstraction: nested map
 
 A wide column store's basic unit of data is a column (name/value pair). A column can be grouped in column families (analogous to a SQL table). Super column families further group column families. You can access each column independently with a row key, and columns with the same row key form a row. Each value contains a timestamp for versioning and for conflict resolution.
 
-- [Big Table](http://www.read.seas.harvard.edu/~kohler/class/cs239-w08/chang06bigtable.pdf)
-- [Cassandra](http://docs.datastax.com/en/cassandra/3.0/cassandra/architecture/archIntro.html)
+- [Big Table](https://www.read.seas.harvard.edu/~kohler/class/cs239-w08/chang06bigtable.pdf)
+- [Cassandra](https://docs.datastax.com/en/archived/cassandra/3.0/cassandra/architecture/archIntro.html)
 
 **Graph Database**
 > Abstraction: graph
@@ -973,8 +958,7 @@ This type is "artificial" in a a way, because this kind of relationship can not 
 
 ## Normalization:  
 To help us properly design our tables we have a set of guidelines which, if followed properly, will help reduce the redundancy and chance of data corruption. We call this "Normalization".  
-[Database Design and Normalization](https://www.dreamincode.net/forums/topic/179103-relational-database-design-normalization/)  
-[Another Database Normalization walkthrough](https://www.databasestar.com/database-normalization/)  
+[Database Normalization walkthrough](https://www.databasestar.com/database-normalization/)  
 
 There are several steps involved in normalizing a database. The steps are referred to as "Normal Forms". There are at least 7 NF. Each NF requires that the NF before it has also been satisfied. The spot between 3NF and 4NF is reserved for the BCNF (Boyce-Codd normal form), which was developed later as a slightly stronger version of the 3NF. Tables that have reached the 3NF are generally considered "normalized".  
 - **1NF:** tables must not contain repeating groups of data
@@ -1038,10 +1022,10 @@ A self-balancing search tree commonly used for database indexes (most relational
 
 ## ETL (Extract, Transform, Load)  
 Extract Transform Load is the procedure for copying data into a different system. We do this to gather and clean data and transfer the data into an easily stored and queryable form.  
-[Databricks ETL](https://databricks.com/glossary/extract-transform-load)  
+[Databricks ETL](https://www.databricks.com/discover/etl)  
 
 ## Data Pipeline
-[Hazelcast a data pipeline](https://hazelcast.com/glossary/data-pipeline/)
+[Hazelcast a data pipeline](https://hazelcast.com/foundations/event-driven-architecture/data-pipeline/)
 
 ----------------------------
 
@@ -1099,13 +1083,11 @@ The advantage of orthogonal persistence environments is simpler and less error-p
 
 ([HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP)) is an [application-layer](https://en.wikipedia.org/wiki/Application_Layer) protocol for transmitting hypermedia documents, such as HTML. It was designed for communication between web browsers and web servers, but it can also be used for other purposes. HTTP follows a classical [client-server model](https://en.wikipedia.org/wiki/Client%E2%80%93server_model), with a client opening a connection to make a request, then waiting until it receives a response. HTTP is a [stateless protocol](https://en.wikipedia.org/wiki/Stateless_protocol), meaning that the server does not keep any data (state) between two requests. Though often based on a TCP/IP layer, it can be used on any reliable [transport layer](https://en.wikipedia.org/wiki/Transport_Layer), that is, a protocol that doesn't lose messages silently like UDP does. RUDP — the reliable update of UDP — is a suitable alternative.
 
-<img align="right" height="250" src="https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview/http-layers.png">
-
-<img align="center" height="150" src="https://www.venafi.com/sites/default/files/2020-12/Difference_HTTP_HTTPS-2.png">
+<img align="right" height="250" src="https://mdn.github.io/shared-assets/images/diagrams/http/overview/http-layers.svg">
 
 [Http overview](https://www.tutorialspoint.com/http/http_overview.htm)
  
-Caching: https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching
+Caching: https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching
  
 **Cookies:** :cookie:
 - a small piece of data that a server sends to the user's web browser. The browser may store it and send it back with later requests to the same server. Typically, it's used to tell if two requests came from the same browser — keeping a user logged-in, for example. It remembers stateful information for the stateless HTTP protocol.
@@ -1118,11 +1100,11 @@ Caching: https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching
 - **Tracking**
 	- Recording and analyzing user behavior
 
-[How a browser works](https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/)
+[How a browser works](https://web.dev/articles/howbrowserswork)
 
 ## HTTP request methods (HTTP verbs):
 
-Indicate the desired action to be performed for a given resource. Each of them implements a different semantic, but some common features are shared by a group of them: e.g. a request method can be [safe](https://developer.mozilla.org/en-US/docs/Glossary/Safe), [idempotent](https://developer.mozilla.org/en-US/docs/Glossary/Idempotent), or [cacheable](https://developer.mozilla.org/en-US/docs/Glossary/cacheable).
+Indicate the desired action to be performed for a given resource. Each of them implements a different semantic, but some common features are shared by a group of them: e.g. a request method can be [safe](https://developer.mozilla.org/en-US/docs/Glossary/Safe), [idempotent](https://developer.mozilla.org/en-US/docs/Glossary/Idempotent), or [cacheable](https://developer.mozilla.org/en-US/docs/Glossary/Cacheable).
 
 - GET
 	- The GET method requests a representation of the specified resource. Requests using GET should only retrieve data.
@@ -1171,11 +1153,11 @@ Here is a simplified example of the initial request headers.
 ------------------------------------------------------
 ## AWS
 
-<img align="right" width="90" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Amazon_Web_Services_Logo.svg/1200px-Amazon_Web_Services_Logo.svg.png">
+<img align="right" width="90" src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg">
 
 ### Amazon Web Services / Cloud Data Principles
 
-> :cloud: I took the [AWS cloud practioner ceritification](https://aws.amazon.com/certification/certified-cloud-practitioner/?trk=ps_a134p000006gXRtAAM&trkCampaign=GLBL-FY21-TrainCert-Certification_PaidSearch&sc_channel=PS&sc_campaign=FY21-TrainCert-Certification_PaidSearch&sc_publisher=Google&sc_category=Training%20and%20Certification&sc_country=US&sc_geo=NAMER&sc_outcome=acq&sc_detail=aws%20cloud%20practitioner%20certification&sc_content=Cloud%20Practitioner%20Solution_exact&sc_matchtype=e&sc_segment=508672713544&sc_medium=TC-P|PS-GO|Brand|Desktop|AW|Training%20and%20Certification|Certification|US|EN|Text|xx|B2I&s_kwcid=AL!4422!3!508672713544!e!!g!!aws%20cloud%20practitioner%20certification&ef_id=EAIaIQobChMIut-plvi48wIVmIjICh0E6AobEAAYAiAAEgJ7EPD_BwE:G:s&s_kwcid=AL!4422!3!508672713544!e!!g!!aws%20cloud%20practitioner%20certification) and [passed](https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A6847536534841802752?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3B4YYhEMILRXCVKvM4uhpanw%3D%3D) after two days of studying mainly using resources provided by AWS. This is the easiest AWS certification, but there are a lot of general pieces of knowledge needed to pass it.
+> :cloud: I took the [AWS cloud practioner ceritification](https://aws.amazon.com/certification/certified-cloud-practitioner/) and [passed](https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A6847536534841802752) after two days of studying mainly using resources provided by AWS. This is the easiest AWS certification, but there are a lot of general pieces of knowledge needed to pass it.
 
 **What the Cloud is:** servers that are accessed over the internet, and the software and databases that run on those servers.  
 
@@ -1347,7 +1329,7 @@ Using **Semaphore**:
 > :building_construction: This section is more of a high level view of some important things to know about database design and software design. You may get a more in depth system design focused interview where you are asked to design a product or fix/improve one.  
 [Here is a useful repo for a system design interview](https://github.com/donnemartin/system-design-primer)
 
-![system design overview](https://camo.githubusercontent.com/e45e39c36eebcc4c66e1aecd4e4145112d8e88e3/687474703a2f2f692e696d6775722e636f6d2f6a6a3341354e382e706e67)
+![system design overview](https://i.imgur.com/jj3A5N8.png)
 
 ### ACID :alembic:
 - Atomicity - each transaction is a single unit (fails or succeeds completely)
@@ -1434,8 +1416,8 @@ What is Bayes theorem?
 P(A|B) = P(A) P(B|A) / P(B)
   
 **Bayes Theorem:**  
-[Bayes theorem, the geometry of changing beliefs (video)](https://www.youtube.com/watch?v=HZGCoVF3YvM&list=WL&index=1)  
-[A visual guide to Bayesian thinking (video)](https://www.youtube.com/watch?v=BrK7X_XlGB8&list=WL&index=1)  
+[Bayes theorem, the geometry of changing beliefs (video)](https://www.youtube.com/watch?v=HZGCoVF3YvM)  
+[A visual guide to Bayesian thinking (video)](https://www.youtube.com/watch?v=BrK7X_XlGB8)  
 
 ----------------------------
 What is the diff between precision/specificity?
@@ -1449,9 +1431,9 @@ Dispersion -> Variance: average of the squared deviation from the mean
 
 [Standard deviation](https://www.mathsisfun.com/data/standard-deviation.html) = √variance (the square root of variance)
 
-[How to Learn Statistics for Data Science As A Self Starter (video)](https://www.youtube.com/watch?v=zRUliXuwJCQ&list=WL&index=1)  
+[How to Learn Statistics for Data Science As A Self Starter (video)](https://www.youtube.com/watch?v=zRUliXuwJCQ)  
 
-[How to Learn Probability Distributions (video)](https://www.youtube.com/watch?v=mBCiKUzwdMs&list=WL&index=3)
+[How to Learn Probability Distributions (video)](https://www.youtube.com/watch?v=mBCiKUzwdMs)
 
 ------------------------------
 
@@ -1472,7 +1454,6 @@ Dispersion -> Variance: average of the squared deviation from the mean
 ## Data
 
 [:books: Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/)  
-[Linkedin Data Analytics help](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-analyst)  
 
 ### Analysis types
 
@@ -1498,7 +1479,6 @@ A **statistical hypothesis** test is a method of [statistical inference](https:/
 **A/B testing** (also known as split testing or bucket testing) is a method of comparing two versions of a webpage or app against each other to determine which one performs better. AB testing is essentially an experiment where two or more variants of a page are shown to users at random, and statistical analysis is used to determine which variation performs better for a given conversion goal.
 - [Airbnb experiments and A/B testing](https://medium.com/airbnb-engineering/experiments-at-airbnb-e2db3abf39e7)
 - [When Should A/B testing not be trusted](https://www.quora.com/When-should-A-B-testing-not-be-trusted-to-make-decisions)
-- [12 Guidelines for A/B testing](https://hookedondata.org/guidelines-for-ab-testing/?utm_campaign=Data_Elixir&utm_medium=email&utm_source=Data_Elixir_194)
 - [A/B testing interview questions](https://www.tutorialspoint.com/ab_testing/ab_testing_interview_questions.htm)
 - [Pinterests metrics to create growth](http://jwegan.com/growth-hacking/27-metrics-pinterests-internal-growth-dashboard/)
 
@@ -1534,7 +1514,7 @@ How do you deal with outliers in a dataset?
 ### Spark
 [Apache Spark](https://spark.apache.org/) is an open-source unified analytics engine for large-scale data processing. Spark provides an interface for programming entire clusters with implicit data parallelism and fault tolerance.  
 
-[Data camp Spark tutorial](https://www.datacamp.com/community/tutorials/apache-spark-python#gs.fMIIqxM)
+[Data camp Spark tutorial](https://www.datacamp.com/tutorial/pyspark-tutorial-getting-started-with-pyspark)
 
 ---------------------------------------------
 
@@ -1544,7 +1524,7 @@ How do you deal with outliers in a dataset?
 [:world_map: An ML roadmap](https://whimsical.com/CA7f3ykvXpnJ9Az32vYXva)   
 [Google ML crash course](https://developers.google.com/machine-learning/crash-course)  
 [Fast AI deep learning course](https://course.fast.ai/)  
-[:books: AIMA online book](http://aima.cs.berkeley.edu/)  
+[:books: AIMA online book](https://aima.cs.berkeley.edu/)  
 
 Possible Interview Topics:
 > Statistical distributions  
@@ -1554,7 +1534,6 @@ Possible Interview Topics:
 > Pandas data munging  
 > A project walkthrough  
 
-[51 Essential Machine Learning Questions](https://www.springboard.com/blog/machine-learning-interview-questions/)  
 [100+ Data Science Interview Questions Edureka](https://www.edureka.co/blog/interview-questions/data-science-interview-questions/)  
 
 ### Evaluation metrics:
@@ -1638,7 +1617,7 @@ Type 2 error is a false negative
 
 **Convolutional Neural Network:**
   	a Deep Learning algorithm which can take in an input image, assign importance (learnable weights and biases) to various aspects/objects in the image and be able to differentiate one from the other.  
-[A comprehensive guide to CNNs](https://towardsdatascience.com/a-comprehensive-guide-to-convolutional-neural-networks-the-eli5-way-3bd2b1164a53)
+[A comprehensive guide to CNNs](https://towardsdatascience.com/convolutional-neural-networks-explained-9cc5188c4939/)
 
 What cross-validation technique would you use on a time series dataset?  
   Time-based / forward-chaining cross-validation (expanding or rolling windows), rather than standard K-fold CV, because time series data is ordered chronologically and random splits would leak future data into past folds.  
@@ -1681,7 +1660,7 @@ Given a stream of text, determine which items in the text map to proper names, s
 [Sentiment analysis](https://en.wikipedia.org/wiki/Sentiment_analysis) (see also [Multimodal sentiment analysis](https://en.wikipedia.org/wiki/Multimodal_sentiment_analysis))  
 Extract subjective information usually from a set of documents, often using online reviews to determine "polarity" about specific objects. It is especially useful for identifying trends of public opinion in social media, for marketing.
 
-BERT: https://www.kaggle.com/mdfahimreshm/bert-in-depth-understanding
+[BERT (Hugging Face docs)](https://huggingface.co/docs/transformers/model_doc/bert)
 
 [Link to top](#table-of-contents)
 
